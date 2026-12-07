@@ -6,7 +6,5 @@ Tecnologias utilizadas:
 - GitHub Pages
   
 Acesso ao sistema:
-https://rubia-polli.github.io/projeto-impulsiona-jovem/
+https://stunning-spirit-production-b3c671a9.up.railway.app/ 
 
-Repositório:
-https://github.com/Rubia-Polli/projeto-impulsiona-jovem
