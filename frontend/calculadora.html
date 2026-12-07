@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Lucro - Impulsiona Jovem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Calculadora de Lucro</h1>
+        <p>Descubra quanto seu negócio pode gerar!</p>
+    </header>
+
+    <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="calculadora.html">Calculadora</a>
+        <a href="cursos.html">Cursos</a>
+        <a href="progresso.html">Meu Progresso</a>
+    </nav>
+
+    <main class="container">
+        <div class="box">
+
+            <h2>Calcule seu lucro</h2>
+
+            <p>Informe a receita e os custos do seu negócio para descobrir o lucro estimado.</p>
+
+            <label for="receita">Receita (R$)</label>
+            <input
+                type="number"
+                id="receita"
+                placeholder="Ex: 5000"
+                min="0"
+                step="0.01"
+                required>
+
+            <label for="custos">Custos (R$)</label>
+            <input
+                type="number"
+                id="custos"
+                placeholder="Ex: 2000"
+                min="0"
+                step="0.01"
+                required>
+
+            <button onclick="calcularLucro()">Calcular lucro</button>
+
+            <h3 id="lucro" aria-live="polite"></h3>
+
+        </div>
+    </main>
+
+    <footer>
+        Projeto Acadêmico - ODS 8
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

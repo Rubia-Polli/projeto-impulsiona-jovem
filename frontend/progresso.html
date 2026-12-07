@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Progresso - Impulsiona Jovem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Meu Progresso</h1>
+        <p>Acompanhe sua evolução empreendedora!</p>
+    </header>
+
+    <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="calculadora.html">Calculadora</a>
+        <a href="cursos.html">Cursos</a>
+        <a href="progresso.html">Meu Progresso</a>
+    </nav>
+
+    <main class="container">
+
+        <div class="box">
+            <h2 id="saudacao">Olá, empreendedor!</h2>
+
+            <p>
+                Aqui você pode acompanhar seus resultados
+                e visualizar seu desenvolvimento no projeto.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Resumo do seu desempenho</h2>
+
+            <div class="card">
+                <h3>Quizzes realizados</h3>
+                <p id="totalQuizzes">Carregando...</p>
+            </div>
+
+            <div class="card">
+                <h3>Última pontuação</h3>
+                <p id="ultimaPontuacao">Carregando...</p>
+            </div>
+
+            <div class="card">
+                <h3>Último resultado</h3>
+                <p id="ultimoResultado">Carregando...</p>
+            </div>
+        </div>
+
+        <div class="box">
+            <h2>Histórico de atividades</h2>
+
+            <p>
+                Confira abaixo os resultados dos quizzes
+                que você já realizou.
+            </p>
+
+            <div id="historico">
+                <p>Carregando histórico...</p>
+            </div>
+        </div>
+
+        <div class="box">
+            <h2>Continue aprendendo!</h2>
+
+            <p>
+                Continue desenvolvendo suas habilidades
+                e explorando novas oportunidades.
+            </p>
+
+            <button onclick="window.location.href='quiz.html'">
+                Realizar novo quiz
+            </button>
+        </div>
+
+    </main>
+
+    <footer>
+        Projeto Acadêmico - ODS 8
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
